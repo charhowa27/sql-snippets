@@ -1,0 +1,8 @@
+# charhowa27/sql-snippets
+*.swp
+.cache/
+*.bak
+.idea/
+.env.*.local
+*.db
+*.sqlite
